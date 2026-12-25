@@ -1,4 +1,4 @@
-# CustomSurgeList — 廣告／追蹤封鎖
+# proxy-config — 廣告／追蹤封鎖
 # 策略：REJECT-DROP（主動丟包，避免 App 無限重試）
 # 每行一條 Surge 規則，不需寫 policy。
 

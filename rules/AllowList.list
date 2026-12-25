@@ -1,4 +1,4 @@
-# CustomSurgeList — 直連白名單
+# proxy-config — 直連白名單
 # 這裡的域名永遠直連，優先於下方所有廣告／黑洞清單。
 # 每行一條 Surge 規則（DOMAIN / DOMAIN-SUFFIX），不需寫 policy。
 # 用途：銀行、政府、內網服務，或任何不該走代理的網站。

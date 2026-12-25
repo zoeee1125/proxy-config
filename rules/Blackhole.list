@@ -1,4 +1,4 @@
-# CustomSurgeList — 已知黑洞域名
+# proxy-config — 已知黑洞域名
 # 策略：REJECT
 #
 # 這些域名「無論如何都連不上」：DNS 不回應、沒有 A 記錄、或 CDN 節點全不可達。
