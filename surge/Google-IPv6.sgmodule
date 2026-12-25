@@ -3,7 +3,7 @@
 #!system=ios
 
 [Script]
-google-ipv6 = type=dns,script-path=https://raw.githubusercontent.com/zoeee1125/CustomSurgeList/main/scripts/google-ipv6.js,timeout=5
+google-ipv6 = type=dns,script-path=https://raw.githubusercontent.com/zoeee1125/proxy-config/main/scripts/google-ipv6.js,timeout=5
 
 [Host]
 www.google.com = script:google-ipv6

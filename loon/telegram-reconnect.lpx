@@ -1,7 +1,7 @@
 #!name = Telegram 重連
 #!desc = 切換網路或打開 Telegram 時，斷開失效的舊連線，減少一直載入中。策略組內的選項都應該是同一條線路（例如 DIRECT 與只含 DIRECT 的策略組），才不會換 IP。主設定需要 disconnect-on-policy-change = true。
 #!author = zoeee1125
-#!homepage = https://github.com/zoeee1125/CustomSurgeList
+#!homepage = https://github.com/zoeee1125/proxy-config
 #!icon = https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram_X.png
 #!system = iOS,iPadOS
 #!loon_version = 3.5.1(983)
@@ -14,6 +14,6 @@ OPEN_INTERVAL = input,60,type=number,tag=開啟時的最短間隔（秒）,desc=
 ENABLE_NOTIFY = switch,false,type=boolean,tag=通知,desc=每次重連時顯示通知，測試時再開
 
 [Script]
-network-changed then script("https://raw.githubusercontent.com/zoeee1125/CustomSurgeList/main/Loon/telegram-reconnect.js", {${POLICY_GROUP}, ${OPEN_INTERVAL}, ${ENABLE_NOTIFY}}) with tag="Telegram 重連-網路變化", timeout=10
-request if ${url} ~= /^http:\/\/tg-reset\.test\// then script("https://raw.githubusercontent.com/zoeee1125/CustomSurgeList/main/Loon/telegram-reconnect.js", {${POLICY_GROUP}, ${OPEN_INTERVAL}, ${ENABLE_NOTIFY}}) with tag="Telegram 重連-開啟", timeout=10
-generic then script("https://raw.githubusercontent.com/zoeee1125/CustomSurgeList/main/Loon/telegram-reconnect.js", {${POLICY_GROUP}, ${OPEN_INTERVAL}, ${ENABLE_NOTIFY}}) with tag="Telegram 重連-手動", img_url="paperplane.fill.system", timeout=10
+network-changed then script("https://raw.githubusercontent.com/zoeee1125/proxy-config/main/scripts/telegram-reconnect.js", {${POLICY_GROUP}, ${OPEN_INTERVAL}, ${ENABLE_NOTIFY}}) with tag="Telegram 重連-網路變化", timeout=10
+request if ${url} ~= /^http:\/\/tg-reset\.test\// then script("https://raw.githubusercontent.com/zoeee1125/proxy-config/main/scripts/telegram-reconnect.js", {${POLICY_GROUP}, ${OPEN_INTERVAL}, ${ENABLE_NOTIFY}}) with tag="Telegram 重連-開啟", timeout=10
+generic then script("https://raw.githubusercontent.com/zoeee1125/proxy-config/main/scripts/telegram-reconnect.js", {${POLICY_GROUP}, ${OPEN_INTERVAL}, ${ENABLE_NOTIFY}}) with tag="Telegram 重連-手動", img_url="paperplane.fill.system", timeout=10
